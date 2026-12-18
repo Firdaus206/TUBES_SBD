@@ -7,13 +7,10 @@ Tugas Besar mata kuliah **Sistem Basis Data** (STITEK Bontang) mengenai perancan
 - **Dosen Pengampu:** Ir. Abadi Nugroho, S.Kom., M.Kom.
 - **DBMS:** MariaDB / MySQL (kompatibel dengan phpMyAdmin & CLI)
 
-## Struktur Folder
+## Isi Repository
 
-- `database/berkah_jaya_sbd.sql` — hasil *dump* lengkap database dari phpMyAdmin.
-- `sql/01_ddl_create_tables.sql` — pembuatan database dan tabel relasional (3NF).
-- `sql/02_dml_insert_data.sql` — data awal `toko`, `kue`, `setoran`, dan `detail_setoran`.
-- `sql/03_queries_dml_join.sql` — contoh `SELECT`, simulasi `UPDATE`/`DELETE`, dan `query JOIN`.
-- `docs/` — laporan tugas besar (`.docx`) dan diagram ERD.
+- `README.md` — dokumentasi singkat proyek dan panduan import database.
+- `berkah_jaya_sbd.sql` — hasil *dump* lengkap database dari phpMyAdmin (struktur tabel, *foreign key*, dan data awal).
 
 ## Skema Tabel (3NF)
 
@@ -26,4 +23,6 @@ Tugas Besar mata kuliah **Sistem Basis Data** (STITEK Bontang) mengenai perancan
 
 1. Buka **phpMyAdmin** (`http://localhost/phpmyadmin`) atau terminal MySQL/MariaDB.
 2. Buat database `berkah_jaya_sbd` (jika belum ada).
-3. Import file `database/berkah_jaya_sbd.sql` (atau jalankan lewat CLI: `mysql -u root -p berkah_jaya_sbd < database/berkah_jaya_sbd.sql`).
+3. Import file `berkah_jaya_sbd.sql` lewat tab **Import** di phpMyAdmin, atau jalankan lewat CLI:
+   ```bash
+   mysql -u root -p berkah_jaya_sbd < berkah_jaya_sbd.sql
